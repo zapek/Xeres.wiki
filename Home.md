@@ -8,4 +8,4 @@
 
 [[Building]]
 
-[[Retroshare links]]]
+[[Retroshare links]]
