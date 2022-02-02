@@ -5,7 +5,7 @@ Windows:
 .\gradlew.bat bootRun
 ```
 
-Linux/MacOS
+Linux/MacOS:
 ```shell
 ./gradlew bootRun
 ```
