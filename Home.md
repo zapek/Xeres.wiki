@@ -8,6 +8,8 @@
 
 [[Building]]
 
+[[Xeres services]]
+
 [[Retroshare links]]
 
 [[Turtle transfert links]]
