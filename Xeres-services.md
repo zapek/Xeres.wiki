@@ -1,3 +1,3 @@
 List of Xeres services
-* Heartbeat
+* [[Heartbeat]]
 * [[RTT]]
