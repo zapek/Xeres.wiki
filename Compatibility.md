@@ -1,6 +1,6 @@
 # Compatibility
 
-Compatibility between Xeres and Retroshare.
+## Compatibility between Xeres and Retroshare
 
 Xeres uses the following features which were introduced in later versions of Retroshare:
 
