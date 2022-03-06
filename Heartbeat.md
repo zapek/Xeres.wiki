@@ -15,8 +15,8 @@ Sends a ping each 5 seconds. Can be used to detect if a peer is gone. Is redunda
 
 ### Retroshare
 
-Sends a heartbeat to all peers every 5 seconds. If a heartbeat is not received for 100 seconds, it checks if there was traffic and if there wasn’t, it assumes the peer is dead.
+Send a heartbeat to all peers every 5 seconds. If a heartbeat is not received for 100 seconds, check if there was traffic and if there wasn’t, assume the peer is dead.
 
 ### Xeres
 
-Sends a heartbeat to all peers every 5 seconds. Doesn't care about the reply because a only a timeout detection based on existing traffic is used.
+Send a heartbeat to all peers every 5 seconds. Do not care about the reply because a timeout detection based on existing traffic is used instead.
