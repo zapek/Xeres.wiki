@@ -3,6 +3,8 @@ Here are some information about the DHT used by Retroshare and Xeres:
 - https://en.wikipedia.org/wiki/Kademlia
 - https://en.wikipedia.org/wiki/Mainline_DHT
 
+Note: the following explanation is incorrect. Please don't bother reading further and wait until I update it.
+
 Retroshare uses the DHT almost like a Bittorrent client, except there's no torrent to download. Please note that it doesn't use it in a "parasitic" kind of way because it directly participates in the DHT's inner working (storing keys, answering queries) and in doing so, helps maintain it.
 
 The InfoHash is the SHA1 hash of:
