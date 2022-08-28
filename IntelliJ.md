@@ -8,7 +8,7 @@
 
 [[images/intellij_git.jpg]]
 
-5) Wait for IntelliJ to setup everything. Recent versions will even download a JDK automatically (it should be JDK 17, if it's JDK 16 then you need to fix it).
+5) Wait for IntelliJ to setup everything. Recent versions will even download a JDK automatically.
 
 6) To run Xeres, open the Gradle panel on the right side of the screen and double click on bootRun.
 
