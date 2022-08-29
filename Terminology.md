@@ -23,3 +23,7 @@ And now to complicate matters...
 A location can create one or several identities. An identity is internally backed by an RSA key. It is used by several services (chat, forums, ...) and everything using GxS (General Exchange Service). An identity is signed by a profile, otherwise it's an anonymous identity which can't be linked to any location or profile.
 
 Synonyms: contact, people, person
+
+## ID
+
+A Xeres ID or Retroshare ID is a string that contains the necessary information for a connection to happen between two locations. After the exchange takes place, both locations can connect to each others.
