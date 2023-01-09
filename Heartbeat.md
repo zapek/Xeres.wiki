@@ -19,4 +19,4 @@ Sends a heartbeat to all peers every 5 seconds. If a heartbeat is not received f
 
 ### Xeres
 
-Sends a heartbeat to all peers every 5 seconds. Doesn't care about the reply because a only a timeout detection based on existing traffic is used.
+Sends a heartbeat to all peers every 5 seconds. Doesn't care about the reply because only a timeout detection based on existing traffic is used.
