@@ -1,7 +1,7 @@
 * [Blog with some technical explanation](https://retroshareteam.wordpress.com/)
 * [Twitter](https://twitter.com/retroshare)
 * [Forums (kinda dead though)](http://retroshare.sourceforge.net/forum/)
-* [Documentation](http://docs.retroshare.net/en/latest/)
+* [GXS documentation](https://hal.inria.fr/hal-01617423/document)
 * [Protocol overview](http://retroshare.sourceforge.net/wiki/index.php/Documentation)
 * [Development corner](http://retroshare.sourceforge.net/wiki/index.php/Developers_Corner)
 * [Github repository](https://github.com/RetroShare/RetroShare)
