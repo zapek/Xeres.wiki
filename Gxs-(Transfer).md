@@ -19,3 +19,12 @@ This is the transfer system used by all Gxs services.
 ## Transactions
 
 [[images/gxs_transfer.png]]
+
+## Retroshare naming
+| Xeres | Retroshare |
+| ----- | ---------- |
+| GxsSyncGroupRequestItem | RsNxsSyncGrpReqItem |
+| GxsSyncGroupItem | RsNxsSyncGrpItem |
+| GxsSyncGroupStatsItem | RsNxsSyncGrpStatsItem |
+| GxsTransferGroupItem | RsNxsGrp |
+| GxsTransactionItem | RsNxsTransacItem |
