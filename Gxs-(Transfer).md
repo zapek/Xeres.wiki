@@ -14,3 +14,6 @@ This is the transfer system used by all Gxs services.
 | GxsTransferGroupItem | 4 | Contains the Gxs group data.
 | GxsTransactionItem | 64 | Controls transactions which is a way to send a collection of items.
 
+## Transactions
+
+[[images/gxs_transfer.png]]
