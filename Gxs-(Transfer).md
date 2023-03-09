@@ -16,6 +16,16 @@ This is the transfer system used by all Gxs services.
 | GxsSyncMessageRequestItem | 16 | Requests a GxsSyncMessageItem. Sent for every subscribed group.
 | GxsTransactionItem | 64 | Controls transactions which is a way to send a collection of items.
 
+## Group syncing
+
+Each minute, Heike asks Juergen if it has new groups by sending a GxsSyncGroupRequestItem containing the last syncing time.
+
+Juergen checks its list of subscribed groups and sends the ids of all of them that have been updated since that last time in a GROUP_LIST_RESPONSE transaction with many GxsSyncGroupItems.
+
+Heike checks against all the groups she already has and requests those that are more recent on Juergen's end by sending a GROUP_LIST_REQUEST transaction with many GxsSyncGroupItems.
+
+Juergen sends back all the groups requested by Heike that is has by doing a transfer transaction.
+
 ## Transactions
 
 [[images/gxs_transfer.png]]
