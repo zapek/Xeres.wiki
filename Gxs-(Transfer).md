@@ -18,17 +18,17 @@ This is the transfer system used by all Gxs services.
 
 ## Transactions
 
-The transfer of data is done using transactions. All items, except GxsSyncGroupRequestItem are done within transactions.
+The transfer of data is done using transactions. All items, except _GxsSyncGroupRequestItem_ are done within transactions.
 
 [[images/gxs_transfer.png]]
 
 ## Group syncing
 
-Each minute, Heike asks Juergen if it has new groups by sending a GxsSyncGroupRequestItem containing the last syncing time.
+Each minute, Heike asks Juergen if it has new groups by sending a _GxsSyncGroupRequestItem_ containing the last syncing time.
 
-Juergen checks its list of subscribed groups and sends the ids of all of them that have been updated since that last time in a GROUP_LIST_RESPONSE transaction with many GxsSyncGroupItems.
+Juergen checks its list of subscribed groups and sends the ids of all of them that have been updated since that last time in a _GROUP_LIST_RESPONSE_ transaction with many _GxsSyncGroupItems_.
 
-Heike checks against all the groups she already has and requests those that are more recent on Juergen's end by sending a GROUP_LIST_REQUEST transaction with many GxsSyncGroupItems.
+Heike checks against all the groups she already has and requests those that are more recent on Juergen's end by sending a _GROUP_LIST_REQUEST_ transaction with many _GxsSyncGroupItems_.
 
 Juergen sends back all the groups requested by Heike that is has by doing a transfer transaction.
 
