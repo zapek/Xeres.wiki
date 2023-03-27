@@ -32,6 +32,8 @@ Heike checks against all the groups she already has and requests those that are 
 
 Juergen sends back all the groups requested by Heike that is has by doing a transfer transaction.
 
+It's also possible to request groups directly. For example Heike sees an identity identifier on the chat that she doesn't have. She will request them directly from Juergen by sending GxsSyncGroupItems with a _GROUP_LIST_REQUEST_.
+
 ## Retroshare naming
 | Xeres | Retroshare |
 | ----- | ---------- |
