@@ -42,3 +42,9 @@ It's also possible to request groups directly. For example Heike sees an identit
 | GxsSyncGroupStatsItem | RsNxsSyncGrpStatsItem |
 | GxsTransferGroupItem | RsNxsGrp |
 | GxsTransactionItem | RsNxsTransacItem |
+| XXX | RsNxsGroupPublishKeyItem |
+| XXX | RsNxsEncryptedDataItem |
+| GxsSyncMessageRequestItem | RsNxsSyncMsgReqItem |
+| GxsSyncMessageItem | RsNxsSyncMsgItem |
+| XXX | RsNxsPullRequestItem |
+| XXX | RsNxsMsg |
