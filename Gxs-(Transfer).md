@@ -47,4 +47,4 @@ It's also possible to request groups directly. For example Heike sees an identit
 | GxsSyncMessageRequestItem | RsNxsSyncMsgReqItem |
 | GxsSyncMessageItem | RsNxsSyncMsgItem |
 | XXX | RsNxsPullRequestItem |
-| XXX | RsNxsMsg |
+| GxsTransferMessageItem| RsNxsMsg |
