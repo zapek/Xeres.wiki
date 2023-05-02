@@ -12,14 +12,18 @@ This is the transfer system used by all Gxs services.
 | GxsSyncGroupItem | 2 | Contains a group id which needs to be transferred. Is typically sent within a list of many, in a transaction.
 | GxsSyncGroupStatsItem | 3 | Requests or contains statistics about a group (number of posts and last timestamp).
 | GxsTransferGroupItem | 4 | Contains the Gxs group data.
-| GxsSyncMessageItem | 8 | XXX
-| GxsSyncMessageRequestItem | 16 | Requests a GxsSyncMessageItem. Sent for every subscribed group.
+| XXX | 5 | Encrypted data item.
+| XXX | 6 | Session key item.
+| GxsSyncMessageItem | 8 | Contains a group id and a message id that needs to be transferred. It typically sent withint a list of many, in a transaction.
+| GxsSyncMessageRequestItem | 16 | Requests a GxsSyncMessageItem. Sent for every subscribed group, every minute.
 | GxsTransferMessageItem | 32 | Contains the Message data
 | GxsTransactionItem | 64 | Controls transactions which is a way to send a collection of items.
+| XXX | 128 | Group publish key item.
+| XXX | 144 | Pull request.
 
 ## Transactions
 
-The transfer of data is done using transactions. All items, except _GxsSyncGroupRequestItem_ are done within transactions.
+The transfer of data is done using transactions. Some items are used within transactions, others are sent directly.
 
 [[images/gxs_transfer.png]]
 
