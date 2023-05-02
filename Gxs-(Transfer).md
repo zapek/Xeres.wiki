@@ -14,6 +14,7 @@ This is the transfer system used by all Gxs services.
 | GxsTransferGroupItem | 4 | Contains the Gxs group data.
 | GxsSyncMessageItem | 8 | XXX
 | GxsSyncMessageRequestItem | 16 | Requests a GxsSyncMessageItem. Sent for every subscribed group.
+| GxsTransferMessageItem | 32 | Contains the Message data
 | GxsTransactionItem | 64 | Controls transactions which is a way to send a collection of items.
 
 ## Transactions
