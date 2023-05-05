@@ -1,5 +1,3 @@
-# Gxs (Transfer)
-
 Service type: none. 
 
 This is the transfer system used by all Gxs services.
