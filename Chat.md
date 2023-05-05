@@ -1,5 +1,3 @@
-# Chat
-
 Service type: 18
 
 Is used to chat.
