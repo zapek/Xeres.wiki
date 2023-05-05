@@ -1,5 +1,3 @@
-# Terminology
-
 The following terminology is used thoroughly within Xeres.
 
 ## Profile
