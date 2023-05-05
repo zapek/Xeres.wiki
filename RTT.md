@@ -1,5 +1,3 @@
-# RTT
-
 Service type: 37
 
 Sends a ping each 10 seconds.
