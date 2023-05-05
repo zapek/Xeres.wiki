@@ -1,4 +1,4 @@
-# User Interface Style Guide
+## User Interface Style Guide
 
 * Margins: 12px
 * Space between elements: 8px
