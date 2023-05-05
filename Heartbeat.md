@@ -1,5 +1,3 @@
-# Heartbeat
-
 Service type: 6
 
 Sends a ping each 5 seconds. Can be used to detect if a peer is gone. Is redundant with the slice probe (which uses 1 minute) and RTT (which uses 10 seconds).
