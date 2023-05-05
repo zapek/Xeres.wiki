@@ -1,5 +1,3 @@
-# Xeres
-
 ## Introduction
 - [[Terminology]]: vocabulary and concepts used
 - [[Compatibility]]: between Xeres and Retroshare
