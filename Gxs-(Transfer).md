@@ -17,7 +17,7 @@ This is the transfer system used by all Gxs services.
 | GxsTransferMessageItem | 32 | Contains the Message data
 | GxsTransactionItem | 64 | Controls transactions which is a way to send a collection of items.
 | XXX | 128 | Group publish key item.
-| XXX | 144 | Pull request.
+| GxsSyncNotifyItem | 144 | Tell the peer that there have been changes and it should request them now.
 
 ## Transactions
 
@@ -49,5 +49,5 @@ It's also possible to request groups directly. For example Heike sees an identit
 | XXX | RsNxsEncryptedDataItem |
 | GxsSyncMessageRequestItem | RsNxsSyncMsgReqItem |
 | GxsSyncMessageItem | RsNxsSyncMsgItem |
-| XXX | RsNxsPullRequestItem |
+| GxsSyncNotifyItem | RsNxsPullRequestItem |
 | GxsTransferMessageItem| RsNxsMsg |
