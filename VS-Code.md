@@ -1,0 +1,11 @@
+- download Visual Studio Code from https://code.visualstudio.com/Download
+- install with the default options
+- install Git and reload VSCode
+- clone from GitHub
+- open the project
+- install the Java extension
+- install a JDK (JDK 21 recommended)
+- restart VSCode
+- wait for the build to complete
+- install the Gradle for Java extension
+- on the left panel, select the Xeres/Tasks/application/bootRun and click the play button
