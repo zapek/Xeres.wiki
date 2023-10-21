@@ -6,7 +6,8 @@ If you want to quickly just run the latest version
 
 ## For developers
 
-If you plan to check the code and so on
+If you plan to check the code and possibly work on it
 
 - [[IntelliJ]]
 - [[Eclipse]]
+- [[VS Code]]
