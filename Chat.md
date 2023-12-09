@@ -90,3 +90,7 @@ A connection challenge is sent from the cleanup routine to all send_challenge_lo
 When wanting to unsubscribe:
 - send a PEER_LEFT message
 - send a unsubscribe item to all participating peers of the room
+
+## Additional information
+
+[Distributed Chats in Retroshare](https://retroshareteam.wordpress.com/2012/11/16/distributed-chat-a-k-a-chat-lobbies/)
