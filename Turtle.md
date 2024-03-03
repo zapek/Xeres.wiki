@@ -30,3 +30,8 @@ Is used for tunnels, file transfers, searches, ...
 | 10 | RsTurtleGenericDataItem |
 | TurtleGenericSearchRequestItem  | RsTurtleSearchRequestItem |
 | TurtleGenericSearchResultItem  | RsTurtleSearchResultItem |
+| 16 | RsTurtleFileMapItem |
+| 17 | RsTurtleFileMapRequestItem |
+| 20 | RsTurtleChunkCrcItem |
+| 21 | RsTurtleChunkCrcRequestItem |
+| 22 | RsTurtleGenericFastDataItem |
