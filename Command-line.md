@@ -11,3 +11,9 @@ Linux/MacOS:
 ```
 
 And a user interface to create your profile should show up.
+
+To pass arguments to Xeres, just use the args feature, for example:
+
+	./gradlew bootRun --args="--no-gui --fast-shutdown"
+
+(Use ``--args="--help"`` to know all arguments)
