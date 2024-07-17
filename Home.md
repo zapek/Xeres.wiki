@@ -16,3 +16,4 @@
 - [[Retroshare links]]: about the Retroshare protocol
 - [[Turtle transfert links]]: the transfert protocol
 - [[DHT]]: the DHT protocol
+- [[Emojis]]: used Emojis and Smileys
