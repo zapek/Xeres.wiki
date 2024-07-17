@@ -11,6 +11,7 @@
 - [[Database]]: using H2
 - [[UI Guidelines]]: working on the user interface
 - [[Testing]]: how to test
+- [[Monitoring]]: checking the running app
 
 ## Protocol
 - [[Xeres services]]: description of the protocol
