@@ -7,6 +7,7 @@
 - [[Gradle]]: using Gradle
 - [[Java]]: java versions
 - [[JavaFX]]: all about JavaFX
+- [[Fonts]]: using FontAwesome
 - [[Database]]: using H2
 - [[UI Guidelines]]: working on the user interface
 
