@@ -4,6 +4,7 @@
 
 ## Development
 - [[Building]]: how to compile and build
+- [[Database debugging]]: how to check the built-in database
 - [[UI Guidelines]]: working on the user interface
 
 ## Protocol
