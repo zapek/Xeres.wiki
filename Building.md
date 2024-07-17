@@ -12,6 +12,6 @@ If you want to quickly run the latest version
 
 If you plan to check the code and possibly work on it
 
-- [[IntelliJ]]
+- [[IntelliJ Community Edition]]
 - [[Eclipse]]
 - [[VS Code]]
