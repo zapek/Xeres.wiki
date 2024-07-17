@@ -1,6 +1,21 @@
+# Using H2
+
+Xeres uses the H2 database. The following is a list of guidelines:
+
+## Data types
+
+### Instant
+
+`TIMESTAMP(9)`
+
+By default, the precision is 6, which is only up to milliseconds instead of nanoseconds. Truncation will occur and make comparison with a fresh instant fail.
+So make sure to always specify 9 as precision.
+
+## Accessing the database
+
 ### Online
 
-When running Xeres with the `dev` profile, there's a built-in H2 Console available, accessible through the _Debug_ menu.
+While Xeres is running with the `dev` profile, there's a built-in H2 Console available, accessible through the _Debug_ menu.
 
 ### Offline
 
