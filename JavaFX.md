@@ -17,7 +17,7 @@ Useful constants:
 
 ### PropertyValueFactory
 
-Property value factory work and can track changes from the original data (they use observables) but are not very flexible, are prone to typos/wrong names that are not detected by the compiler and don't work with records. Instead, try to use the following:
+Property value factory work and can track changes from the original data (they use observables) but are not very flexible, are prone to typos/wrong names that are not detected by the compiler and don't work with records. Instead, if you do not need to track changes, try to use the following:
 
 ```java
 TableColumn<Person, String> lastColumn = new TableColumn<>("Last");
