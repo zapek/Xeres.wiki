@@ -14,7 +14,7 @@
 - [[Monitoring]]: checking the running app
 
 ## Protocol
-- [[Xeres services]]: description of the protocol
+- [[Xeres Services]]: description of the protocol
 - [[Xeres Markdown]]: all about the MD protocol
 - [[Retroshare links]]: about the Retroshare protocol
 - [[Turtle transfert links]]: the transfert protocol
