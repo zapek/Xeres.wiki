@@ -5,8 +5,9 @@
 ## Development
 - [[Building]]: how to compile and build
 - [[Gradle]]: using Gradle
-- [[Java]]: java versions
+- [[Java]]: Java versions
 - [[JavaFX]]: all about JavaFX
+. [[Javadoc]]: writing good Javadoc
 - [[Fonts]]: using FontAwesome
 - [[Database]]: using H2
 - [[UI Guidelines]]: working on the user interface
