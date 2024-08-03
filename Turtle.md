@@ -6,13 +6,13 @@ Is used for tunnels, file transfers, searches, ...
 
 | Item | Subtype | Purpose |
 | ---- | ------- | ------- |
-| TurtleStringSearchRequestItem| 1 | |
-| TurtleFileSearchResultItem | 2 | |
-| TurtleTunnelRequestItem | 3 | |
-| TurtleTunnelResultItem | 4 | |
-| TurtleRegExpSearchRequestItem | 9 | |
-| TurtleGenericSearchRequestItem | 11 | |
-| TurtleGenericSearchResultItem | 12 | |
+| TurtleStringSearchRequestItem| 1 | Used to do a string search for a file |
+| TurtleFileSearchResultItem | 2 | Used to provide the results of a file search |
+| TurtleTunnelRequestItem | 3 | Used for opening a tunnel |
+| TurtleTunnelResultItem | 4 | Used for acknowledging that a tunnel has been opened |
+| TurtleRegExpSearchRequestItem | 9 | Used to do a regexp search for a file |
+| TurtleGenericSearchRequestItem | 11 | Used to do searches in a generic way |
+| TurtleGenericSearchResultItem | 12 | Used to provide a result for a generic search |
 
 
 ## Turtle transfers
@@ -24,14 +24,14 @@ Is used for tunnels, file transfers, searches, ...
 | TurtleFileSearchResultItem | RsTurtleSearchResultItem |
 | TurtleTunnelRequestItem | RsTurtleOpenTunnelItem |
 | TurtleTunnelResultItem | RsTurtleTunnelOkItem |
-| 7 | RsTurtleFileRequestItem |
-| 8 | RsTurtleFileDataItem |
+| TurtleFileRequestItem | RsTurtleFileRequestItem |
+| TurtleFileDataItem | RsTurtleFileDataItem |
 | TurtleRegExpSearchRequestItem | RsTurtleRegExpSearchRequestItem |
 | TurtleGenericDataItem | RsTurtleGenericDataItem |
 | TurtleGenericSearchRequestItem  | RsTurtleSearchRequestItem |
 | TurtleGenericSearchResultItem  | RsTurtleSearchResultItem |
-| 16 | RsTurtleFileMapItem |
-| 17 | RsTurtleFileMapRequestItem |
-| 20 | RsTurtleChunkCrcItem |
-| 21 | RsTurtleChunkCrcRequestItem |
+| TurtleFileMapItem | RsTurtleFileMapItem |
+| TurtleFileMapRequestItem | RsTurtleFileMapRequestItem |
+| TurtleChunkCrcItem | RsTurtleChunkCrcItem |
+| TurtleChunkCrcRequestItem | RsTurtleChunkCrcRequestItem |
 | TurtleGenericFastDataItem | RsTurtleGenericFastDataItem |
