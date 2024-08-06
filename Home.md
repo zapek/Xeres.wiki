@@ -16,7 +16,7 @@
 
 ## Protocol
 - [[Services]]: description of the protocol
-- [[Xeres Markdown]]: all about the MD protocol
+- [[Markdown]]: all about the Markdown used within Xeres
 - [[Retroshare Links]]: about the Retroshare protocol
 - [[Turtle Transfert Links]]: the transfert protocol
 - [[DHT]]: the DHT protocol
