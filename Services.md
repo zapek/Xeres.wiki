@@ -1,4 +1,4 @@
-List of Xeres services
+List of the services
 * [[Heartbeat]]
 * [[RTT]]
 * [[Chat]]
