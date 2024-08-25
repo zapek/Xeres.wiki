@@ -1,3 +1,5 @@
+Note: VSCode is being changed a lot and very quickly. For Java stuff, sometimes it works, sometimes it doesn't.
+
 1. Download Visual Studio Code from https://code.visualstudio.com/Download
 2. Install with the default options
 3. Install Git and restart VSCode
