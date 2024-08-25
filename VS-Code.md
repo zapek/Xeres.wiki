@@ -1,11 +1,10 @@
 1. Download Visual Studio Code from https://code.visualstudio.com/Download
 2. Install with the default options
-3. Install Git and reload VSCode
-4. Clone from GitHub
+3. Install Git and restart VSCode
+4. Select _Clode Git Repository..._ Clone from GitHub (or enter directly https://github.com/zapek/Xeres in the URL bar)
 5. Open the project
-6. Install the Java extension
+6. Install the recommended Extension Pack for Java
 7. Install a JDK (JDK 21 recommended)
 8. Restart VSCode
 9. Wait for the build to complete
-10. Install the Gradle for Java extension
-11. On the left panel, select the Xeres/Tasks/application/bootRun and click the play button
+10. On the left panel, select the little elephant (Gradle), then the Xeres/Tasks/application/bootRun and click the play button
