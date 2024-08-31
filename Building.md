@@ -16,3 +16,5 @@ If you plan to check the code and possibly work on it
 - [[IntelliJ IDEA Ultimate]]
 - [[Eclipse]]
 - [[VS Code]]
+- [[NetBeans]]
+
