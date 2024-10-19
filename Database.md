@@ -28,7 +28,7 @@ With IntelliJ Ultimate, create the following Database connection with the built-
 - User: ``sa``
 - There's no password
 
-You can also download the [H2 installer](https://www.h2database.com/html/download.html) (version to use: 2.1.214).
+You can also download the [H2 installer](https://www.h2database.com/html/download.html) (version to use: 2.2.224).
 Then run the H2 console with the following settings:
 
 - Saved Settings: Generic H2 (Embedded)
