@@ -8,7 +8,7 @@
 - [[Java]]: Java versions
 - [[JavaFX]]: all about JavaFX
 - [[Javadoc]]: writing good Javadoc
-- [[Fonts]]: using FontAwesome
+- [[Fonts]]: using Material Design 2
 - [[Database]]: using H2
 - [[UI Guidelines]]: working on the user interface
 - [[Testing]]: how to test
