@@ -22,6 +22,7 @@ Location B:
 
 - run the installer
 - run Xeres
+- confirm the firewall requester if it pops up (Allow)
 - enter Foo as profile name
 - click Create
 - the main window should show up
@@ -48,6 +49,7 @@ Location B:
 - in Foo, click on the Contacts tab
 - select Bar in the list
 - click the Chat button
+- move the messaging window slightly to the left
 - type "hello" then press enter
 - a window should open in Bar
 - type "hey" from Bar
