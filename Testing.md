@@ -63,7 +63,40 @@ Location B:
 - select the Test chat room
 - in Bar, click on the Chats tab
 - wait for it to appear in Public, it can take a while
-- unroll the Public tree, use the contest menu in Test and select Join
+- unroll the Public tree, use the context menu in Test and select Join
 - unroll the Subscribed tree, select Test
 - enter "hello" in the chat room, press enter
 - the message should appear in Foo
+
+### Create a forum
+
+- in Foo, click on the Forums tab
+- click the create forum button
+- enter Test as name and Anything as description, click Create
+- select the Test forum
+- in Bar, click the Forums tab
+- wait for it to appear in Popular, it can take a while
+- unroll the Popular tree, use the context menu in Test and select Subscribe
+- unroll the Subscribed tree, select Test
+- in Foo, click on the create message button
+- enter "First" in the title and "hello world" as text, press Send
+- a message should appear in the list, click on it
+- in Bar, the message should appear as well after a while, click on it
+- compare both messages in Foo and Bar, they should be the same
+- in Bar, use the Reply over the message's context menu
+- enter "It works *very* **well**!", click Send
+- the message should appear in Foo
+
+### Search and transfer files
+
+- in Foo, open an explorer in %appdata%\Xeres\Incoming
+- press "new text document"
+- enter "info" as same and save it, double click on it and enter "hello there" as content, save
+- still in Foo, go to the Configure shares menu
+- tick "Searchable" for the incoming directory, click Apply and close
+- wait a minute for the file to get indexed
+- in Bar, go to the files tab and search for info until it appears
+- use the "download" context menu
+- click on the download tab on the left, wait until the file is marked as "Done"
+- context menu "Open"
+- the file should have the same content as when created
