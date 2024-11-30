@@ -57,3 +57,7 @@ One can do it with FXML only like:
     </columns>
 </TableView>
 ```
+
+## UI events
+
+UI actions should always be performed on the UI thread, for example in a WebClient's `doOnSuccess()` always use `Platform.runLater()` if you need to update the UI.
