@@ -4,6 +4,13 @@ Run the `test` Gradle task.
 
 ## Manual Testing
 
+### Reporting errors
+
+Clicking the clipboard icon on the top right of error requesters will create an error report that you can
+easily paste into an [issue](https://github.com/zapek/Xeres/issues).
+
+[[images/error_requester.jpg]]
+
 ### Using Multiple Configurations
 
 Pass the following arguments to run multiple instances.
