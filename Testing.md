@@ -96,10 +96,10 @@ Location B:
 
 ### Search and transfer files
 
-- in Foo, open an explorer in %appdata%\Xeres\Incoming
+- Open an explorer in %appdata%\Xeres\Incoming
 - press "new text document"
 - enter "info" as same and save it, double click on it and enter "hello there" as content, save
-- still in Foo, go to the Configure shares menu
+- in Foo, go to the Configure shares menu
 - tick "Searchable" for the incoming directory, click Apply and close
 - wait a minute for the file to get indexed (can take up to 10 minutes)
 - in Bar, go to the files tab and search for info until it appears
