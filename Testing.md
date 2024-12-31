@@ -69,7 +69,7 @@ Location B:
 - enter Test as name and Anything as topic, click Create
 - select the Test chat room
 - in Bar, click on the Chats tab
-- wait for it to appear in Public, it can take a while
+- wait for it to appear in Public, it can take a while (2 minutes max)
 - unroll the Public tree, use the context menu in Test and select Join
 - unroll the Subscribed tree, select Test
 - enter "hello" in the chat room, press enter
