@@ -36,4 +36,4 @@ Sends a RTT item to all peers every 10 seconds. Uses it to compute the lag to di
 
 ### Xeres
 
-Sends a RTT item to all peers every 10 seconds. Doesn't use it for anything yet.
+Sends a RTT item to all peers every 10 seconds. Uses it to compute the lag to display in the statistics user interface.
