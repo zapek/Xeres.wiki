@@ -13,6 +13,7 @@
 - [[UI Guidelines]]: working on the user interface
 - [[Testing]]: how to test
 - [[Monitoring]]: checking the running app
+- [[Tips & Tricks]]: various development helpers
 
 ## Protocol
 - [[Services]]: description of the protocol
