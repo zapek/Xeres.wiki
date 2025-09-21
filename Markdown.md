@@ -4,7 +4,7 @@ Xeres doesn't implement HTML for the following reasons:
 - it requires CSS to be really useful (and this adds more bloat)
 - it has security issues (will that JS interpreter coming with that WebKit fork really be turned off?)
 
-Because of that, a simple markdown renderer and editor is implemented instead and incoming HTML is converted to markdown.
+Because of that, a markdown renderer and editor is implemented instead and incoming HTML is converted to markdown. It uses [commonmark-java](https://github.com/commonmark/commonmark-java/).
 
 ## Supported syntax
 
