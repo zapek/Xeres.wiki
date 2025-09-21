@@ -1,4 +1,4 @@
-1. Install JDK 21 (https://adoptium.net/download). Don't forget to set the JavaSoft registry in the Installer.
+1. Install a JDK of the correct Java version (https://adoptium.net/download). Don't forget to set the JavaSoft registry in the Installer.
 2. Download NetBeans from https://netbeans.apache.org/
 3. Install using default options unless you know what you're doing
 4. Run NetBeans and select _Team / Git / Clone_
