@@ -19,6 +19,6 @@
 - [[Services]]: description of the protocol
 - [[Markdown]]: all about the Markdown used within Xeres
 - [[Retroshare Links]]: about the Retroshare protocol
-- [[Turtle Transfert Links]]: the Turtle transfer protocol
+- [[Turtle Transfer Links]]: the Turtle transfer protocol
 - [[DHT]]: the DHT protocol
 - [[Emojis]]: used Emojis and Smileys
