@@ -1,4 +1,4 @@
-Building with the command line is really easy. You just need to have Java 21 installed then type:
+Building with the command line is really easy. You just need to have Java 25 installed then type:
 
 Windows:
 ```shell
