@@ -24,4 +24,4 @@ Synonyms: contact, people, person
 
 ## ID
 
-A Xeres ID or Retroshare ID is a string that contains the necessary information for a connection to happen between two locations. After the exchange takes place, both locations can connect to each others.
+A Xeres ID or Retroshare ID is a string that contains the necessary information for a connection to happen between two locations. After the exchange takes place, both locations can connect to each others. Since Xeres 1.0.0, any location pertaining to an accepted profile will be connected to.
