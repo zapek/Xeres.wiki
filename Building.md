@@ -1,6 +1,6 @@
 ## Requirements
 
-- Java 25 (recommended: [GraalVM](https://www.graalvm.org/downloads/) or [Temurin](https://adoptium.net/temurin/releases/?package=jdk&version=25))
+- Java 25 (see [[Java]])
 
 ## Terminal
 
