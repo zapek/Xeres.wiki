@@ -6,7 +6,7 @@ Xeres uses JDK 25. It has been tested with GraalVM and it is recommended if you 
 
 Do not use Zulu because its integrated JavaFX has compatibility problems.
 
-## Updating Java version
+## Updating major Java version
 
 First, consider sticking to LTS unless there's a very desired feature or an important bug fix. There's often a gap between _no support_ of a non-LTS version and Gradle not supporting the newer one yet.
 
