@@ -16,7 +16,8 @@
 - [[Tips & Tricks]]: various development helpers
 
 ## Protocol
-- [[Services]]: description of the protocol
+- [[Services]]: description of the different services
+- [[Specifications]]: technical specifications
 - [[Markdown]]: all about the Markdown used within Xeres
 - [[Retroshare Links]]: about the Retroshare protocol
 - [[Turtle Transfer Links]]: the Turtle transfer protocol
