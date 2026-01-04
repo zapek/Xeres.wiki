@@ -20,5 +20,11 @@ PNG or JPEG
 
 Maximum image size: 640 x 480 pixels (total pixels, not the actual width/height)
 
+### Identity Groups
+
+PNG or JPEG
+128 x 128
+
+
 
 
