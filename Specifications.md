@@ -1,3 +1,5 @@
+This is a work in progress and contains the size limits I managed to more or less find.
+
 PGP name size: 64 bytes
 PGP email size: 64 bytes
 RSID maximum nickname size: 30 unicode chars
