@@ -16,7 +16,7 @@ GxS messages maximum serialized size: 262'143 bytes (2 ^ 18 - 1)
 ### Board Groups
 
 PNG or JPEG
-64 x 64 (128 x 128 for defnax only)
+128 x 128
 
 ### Board Messages
 
