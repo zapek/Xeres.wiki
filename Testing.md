@@ -37,7 +37,7 @@ Location B:
 ### Create another location
 
 - open a PowerShell window
-- cd appdata\local\Xeres
+- cd %LOCALAPPDATA%\Xeres
 - .\Xeres.exe --data-dir=c:\bar
 - enter Bar as profile name
 - click Create
@@ -82,7 +82,7 @@ Location B:
 - enter Test as name and Anything as description, click Create
 - select the Test forum
 - in Bar, click the Forums tab
-- wait for it to appear in Popular, it can take a while
+- wait for it to appear in Popular
 - unroll the Popular tree, use the context menu in Test and select Subscribe
 - unroll the Subscribed tree, select Test
 - in Foo, click on the create message button
