@@ -94,6 +94,38 @@ Location B:
 - enter "It works *very* **well**!", click Send
 - the message should appear in Foo
 
+## Create a channel
+
+- in Foo, click on the Channels tab
+- click the create channel button
+- enter Test as name and Anything as description, add a picture if possible, click Create
+- select the Test channel
+- in Bar, click the Channels tab
+- wait for it to appear in Popular
+- unroll the Popular tree, use the context menu in Test and select Subscribe
+- unroll the Subscribed tree, select Test
+- in Foo, click on the create message button
+- enter "First" in the title and "hello world" as text, add a picture if possible, and even a link, press Send
+- a message should appear in the list, click on it
+- in Bar, the message should appear as well after a while, click on it
+- compare both messages in Foo and Bar, they should be the same
+
+## Create a board
+
+- in Foo, click on the Boards tab
+- click the create board button
+- enter Test as name and Anything as description, add a picture if possible, click Create
+- select the Test board
+- in Bar, click the Boards tab
+- wait for it to appear in Popular
+- unroll the Popular tree, use the context menu in Test and select Subscribe
+- unroll the Subscribed tree, select Test
+- in Foo, click on the create message button
+- enter "First" in the title and "hello world" as text, add a picture if possible, and even a link, press Send
+- a message should appear in the list, click on it
+- in Bar, the message should appear as well after a while, click on it
+- compare both messages in Foo and Bar, they should be the same
+
 ### Search and transfer files
 
 - Open an explorer in %appdata%\Xeres\Incoming
