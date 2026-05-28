@@ -94,7 +94,7 @@ Location B:
 - enter "It works *very* **well**!", click Send
 - the message should appear in Foo
 
-## Create a channel
+### Create a channel
 
 - in Foo, click on the Channels tab
 - click the create channel button
@@ -110,7 +110,7 @@ Location B:
 - in Bar, the message should appear as well after a while, click on it
 - compare both messages in Foo and Bar, they should be the same
 
-## Create a board
+### Create a board
 
 - in Foo, click on the Boards tab
 - click the create board button
