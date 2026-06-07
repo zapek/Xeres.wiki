@@ -139,3 +139,8 @@ Location B:
 - click on the download tab on the left, wait until the file is marked as "Done"
 - context menu "Open"
 - the file should have the same content as when created
+
+### Identity transfer
+
+- Change the profile picture in Foo
+- Wait for it to change in Bar's contact list
