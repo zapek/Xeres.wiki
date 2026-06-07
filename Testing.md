@@ -37,11 +37,12 @@ Location B:
 ### Create another location
 
 - open a PowerShell window
-- cd %LOCALAPPDATA%\Xeres
+- cd $env:localappdata\Xeres
 - .\Xeres.exe --data-dir=c:\bar
 - enter Bar as profile name
 - click Create
 - the main window should show up
+- change the theme to make it easier to know who is who
 
 ### Connect both locations
 
