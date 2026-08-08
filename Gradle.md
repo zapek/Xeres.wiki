@@ -1,6 +1,8 @@
 # Upgrading Gradle
 
-Automatically done by dependabot.
+Automatically done by dependabot (usually).
+
+Otherwise: `./gradlew :wrapper --gradle-version latest`
 
 # Running Tests
 
