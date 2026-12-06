@@ -31,6 +31,8 @@ Location B:
 - run Xeres
 - confirm the firewall requester if it pops up (Allow)
 - enter Foo as profile name
+- enter 1234 as password
+- dismiss the 'weak warning'
 - click Create
 - the main window should show up
 
@@ -40,6 +42,8 @@ Location B:
 - cd $env:localappdata\Xeres
 - .\Xeres.exe --data-dir=c:\bar
 - enter Bar as profile name
+- enter 1234 as password
+- dismiss the 'weak warning'
 - click Create
 - the main window should show up
 - change the theme to make it easier to know who is who
@@ -47,10 +51,16 @@ Location B:
 ### Connect both locations
 
 - in Foo click the copy ID to clipboard button
-- in Bar, click Add Peer and paste the ID, then click Add
+- in Bar, click Add Peer and paste the ID, set the Thrust to full, then click Add
 - click the copy ID to clipboard button
-- in Foo, click Add Peer and paste the ID, select the local IP address in the Addresses field the then click Add
+- in Foo, click Add Peer and paste the ID, set the Thrust to full, select the local IP address in the Addresses field the then click Add
 - both locations should connect together
+
+### Create a chat room for a later test
+
+- in Foo, click on the Chats tab
+- click the create chat room button
+- enter Test as name and Anything as topic, click Create
 
 ### Send a message
 
@@ -61,19 +71,6 @@ Location B:
 - type "hello" then press enter
 - a window should open in Bar
 - type "hey" from Bar
-- the message should appear in Foo
-
-### Create a chat room
-
-- in Foo, click on the Chats tab
-- click the create chat room button
-- enter Test as name and Anything as topic, click Create
-- select the Test chat room
-- in Bar, click on the Chats tab
-- wait for it to appear in Public, it can take a while (2 minutes max)
-- unroll the Public tree, use the context menu in Test and select Join
-- unroll the Subscribed tree, select Test
-- enter "hello" in the chat room, press enter
 - the message should appear in Foo
 
 ### Create a forum
@@ -127,6 +124,16 @@ Location B:
 - in Bar, the message should appear as well after a while, click on it
 - compare both messages in Foo and Bar, they should be the same
 
+### Test the chat room
+
+- in Foo, select the Test chat room
+- in Bar, click on the Chats tab
+- wait for it to appear in Public, it can take a while (2 minutes max)
+- unroll the Public tree, use the context menu in Test and select Join
+- unroll the Subscribed tree, select Test
+- enter "hello" in the chat room, press enter
+- the message should appear in Foo
+
 ### Search and transfer files
 
 - Open an explorer in %appdata%\Xeres\Incoming
@@ -145,3 +152,11 @@ Location B:
 
 - Change the profile picture in Foo
 - Wait for it to change in Bar's contact list
+
+### Mail
+
+- in Foo, click the new mail button
+- click the 'To' button
+- select 'Bar@location', click OK
+- put a subject and message, press send
+- the mail should appear in Sent on Foo and in Inbox in Bar
